@@ -10,6 +10,6 @@ CS and Physics at Virginia Tech, class of 2028. I build backend systems, AI tool
 - **[FNet LM](https://github.com/Yuvisarin17/Fnet-lm):** 12.3M-parameter language model that uses causal FFT convolution instead of attention. PyTorch.
 - **TenChem:** command-line quantum chemistry tool that turns a molecule file into a DMRG energy with an error estimate. Python, PySCF, block2. Private code.
 - **Unskipped:** music tracking app in iOS TestFlight beta. React Native, Node.js, PostgreSQL, Redis. Private code.
-- **Kaka:** offline voice assistant running Whisper, Qwen and Piper on one 8 GB GPU. Demo coming soon.
+- **Kaka:** offline voice assistant running Whisper, Qwen and Piper on one 8 GB GPU. Private code.
 
 [Website](https://yuvisarin17.github.io) · [LinkedIn](https://www.linkedin.com/in/yuvraj-sarin) · [Email](mailto:yuvisarin12@gmail.com)
